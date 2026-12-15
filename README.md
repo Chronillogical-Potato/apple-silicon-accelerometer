@@ -15,6 +15,9 @@ more information: [read the article on Medium](https://medium.com/@oli.bourbonna
 it turns out modern macbook pros have an undocumented mems accelerometer + gyroscope managed by the sensor processing unit (spu).
 this project reads both via iokit hid, along with lid angle and ambient light sensors from the same interface
 
+the current implementation requires root (sudo) to read sensor data.
+however, root privileges are not strictly necessary on all configurations.
+
 Built with this
 Haptyk - Free macOS app that turns your typing force into real mechanical keyboard sounds using the accelerometer.
 taigrr/spank - Slap your MacBook, it yells back. Uses Apple Silicon accelerometer via IOKit HID.
